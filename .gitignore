@@ -1,0 +1,8 @@
+# Do not commit personal records; keep them in a separate private folder.
+FRAVASHI.md
+history/
+my-fravashi/
+private/
+.env
+.env.*
+.DS_Store
